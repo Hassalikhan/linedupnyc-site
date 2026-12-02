@@ -1,6 +1,11 @@
 {
+<<<<<<< Updated upstream
   "updated_at": "2026-12-01T11:40:08.839351+00:00",
   "updated_at_local": "06:40 AM",
+=======
+  "updated_at": "2026-12-02T03:27:13.714191+00:00",
+  "updated_at_local": "10:27 PM",
+>>>>>>> Stashed changes
   "day_of_week": "Tuesday",
   "venue_count": 35,
   "venues": [
@@ -28,7 +33,7 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.3,
-      "google_rating_count": 426
+      "google_rating_count": 424
     },
     {
       "id": 2,
@@ -54,7 +59,11 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.4,
+<<<<<<< Updated upstream
       "google_rating_count": 921
+=======
+      "google_rating_count": 924
+>>>>>>> Stashed changes
     },
     {
       "id": 3,
@@ -72,6 +81,7 @@
       "color": "#1E3A5F",
       "ig": "https://instagram.com/myka_greek.usa",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -79,6 +89,15 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 33,
+      "estimated_wait": 15,
+      "min_wait": 12,
+      "max_wait": 18,
+      "status": "NOT BAD AT ALL",
+      "status_color": "#FACC15",
+>>>>>>> Stashed changes
       "google_rating": 4,
       "google_rating_count": 558
     },
@@ -132,7 +151,11 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.1,
+<<<<<<< Updated upstream
       "google_rating_count": 370
+=======
+      "google_rating_count": 369
+>>>>>>> Stashed changes
     },
     {
       "id": 6,
@@ -150,6 +173,7 @@
       "color": "#D4442A",
       "ig": "https://instagram.com/princestreetpizza",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -157,8 +181,17 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 74,
+      "estimated_wait": 24,
+      "min_wait": 18,
+      "max_wait": 30,
+      "status": "IT'S MOVING, BUT MAY BE A MINUTE",
+      "status_color": "#FB923C",
+>>>>>>> Stashed changes
       "google_rating": 4.4,
-      "google_rating_count": 9331
+      "google_rating_count": 9333
     },
     {
       "id": 7,
@@ -202,6 +235,7 @@
       "color": "#E8B828",
       "ig": "https://instagram.com/katzsdelicatessen",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -211,6 +245,17 @@
       "status_color": "#6B7280",
       "google_rating": 4.5,
       "google_rating_count": 57083
+=======
+      "is_open": true,
+      "busyness": 18,
+      "estimated_wait": 6,
+      "min_wait": 5,
+      "max_wait": 7,
+      "status": "WALK RIGHT IN",
+      "status_color": "#4ADE80",
+      "google_rating": 4.5,
+      "google_rating_count": 57104
+>>>>>>> Stashed changes
     },
     {
       "id": 9,
@@ -228,6 +273,7 @@
       "color": "#D4763A",
       "ig": "https://instagram.com/levainbakery",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -235,8 +281,17 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 15,
+      "estimated_wait": 4,
+      "min_wait": 3,
+      "max_wait": 5,
+      "status": "WALK RIGHT IN",
+      "status_color": "#4ADE80",
+>>>>>>> Stashed changes
       "google_rating": 4.7,
-      "google_rating_count": 3970
+      "google_rating_count": 3971
     },
     {
       "id": 10,
@@ -262,7 +317,7 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.1,
-      "google_rating_count": 1328
+      "google_rating_count": 1331
     },
     {
       "id": 11,
@@ -288,7 +343,11 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.8,
+<<<<<<< Updated upstream
       "google_rating_count": 957
+=======
+      "google_rating_count": 960
+>>>>>>> Stashed changes
     },
     {
       "id": 12,
@@ -366,7 +425,11 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 4.7,
+<<<<<<< Updated upstream
       "google_rating_count": 4457
+=======
+      "google_rating_count": 4465
+>>>>>>> Stashed changes
     },
     {
       "id": 15,
@@ -410,6 +473,7 @@
       "color": "#8B2252",
       "ig": "https://www.instagram.com/ledivenyc/",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -417,6 +481,15 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 84,
+      "estimated_wait": 35,
+      "min_wait": 27,
+      "max_wait": 43,
+      "status": "IT'S MOVING, BUT MAY BE A MINUTE",
+      "status_color": "#FB923C",
+>>>>>>> Stashed changes
       "google_rating": null,
       "google_rating_count": null
     },
@@ -436,6 +509,7 @@
       "color": "#722F37",
       "ig": "https://www.instagram.com/ledivenyc/",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -443,6 +517,15 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 81,
+      "estimated_wait": 30,
+      "min_wait": 23,
+      "max_wait": 37,
+      "status": "IT'S MOVING, BUT MAY BE A MINUTE",
+      "status_color": "#FB923C",
+>>>>>>> Stashed changes
       "google_rating": null,
       "google_rating_count": null
     },
@@ -488,13 +571,13 @@
       "color": "#1C1C2E",
       "ig": "https://www.instagram.com/tomijazznewyork_official/",
       "type": "food",
-      "is_open": false,
-      "busyness": 0,
-      "estimated_wait": 0,
-      "min_wait": 0,
-      "max_wait": 0,
-      "status": "CLOSED",
-      "status_color": "#6B7280",
+      "is_open": true,
+      "busyness": 75,
+      "estimated_wait": 31,
+      "min_wait": 24,
+      "max_wait": 38,
+      "status": "IT'S MOVING, BUT MAY BE A MINUTE",
+      "status_color": "#FB923C",
       "google_rating": null,
       "google_rating_count": null
     },
@@ -618,6 +701,7 @@
       "color": "#8B0000",
       "ig": "https://www.instagram.com/emiliosballato/",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -625,6 +709,15 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 80,
+      "estimated_wait": 50,
+      "min_wait": 38,
+      "max_wait": 62,
+      "status": "PREPARE TO WAIT, IT'S A HOT LINE",
+      "status_color": "#F87171",
+>>>>>>> Stashed changes
       "google_rating": null,
       "google_rating_count": null
     },
@@ -644,6 +737,7 @@
       "color": "#CD853F",
       "ig": "https://www.instagram.com/scarrspizza/",
       "type": "food",
+<<<<<<< Updated upstream
       "is_open": false,
       "busyness": 0,
       "estimated_wait": 0,
@@ -651,6 +745,15 @@
       "max_wait": 0,
       "status": "CLOSED",
       "status_color": "#6B7280",
+=======
+      "is_open": true,
+      "busyness": 52,
+      "estimated_wait": 16,
+      "min_wait": 12,
+      "max_wait": 20,
+      "status": "NOT BAD AT ALL",
+      "status_color": "#FACC15",
+>>>>>>> Stashed changes
       "google_rating": null,
       "google_rating_count": null
     },
@@ -782,7 +885,7 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 3.7,
-      "google_rating_count": 2904
+      "google_rating_count": 2905
     },
     {
       "id": 31,
@@ -860,7 +963,11 @@
       "status": "CLOSED",
       "status_color": "#6B7280",
       "google_rating": 3,
+<<<<<<< Updated upstream
       "google_rating_count": 870
+=======
+      "google_rating_count": 871
+>>>>>>> Stashed changes
     },
     {
       "id": 34,
