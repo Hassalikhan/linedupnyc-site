@@ -5,7 +5,6 @@ Outputs a JSON file that the iOS app reads from a hosted URL.
 Uses America/New_York timezone for all hour-based calculations.
 """
 
-import requests
 import json
 import time
 import os
@@ -14,7 +13,6 @@ from zoneinfo import ZoneInfo
 
 NYC_TZ = ZoneInfo("America/New_York")
 
-API_KEY = os.environ.get("GOOGLE_PLACES_API_KEY", "")
 
 VENUES = [
     {
@@ -477,24 +475,6 @@ VENUES = [
 OUTPUT_FILE = "linedup_data.json"
 
 
-def fetch_place_details(place_id):
-    url = "https://places.googleapis.com/v1/places/" + place_id
-    headers = {
-        "X-Goog-Api-Key": API_KEY,
-        "X-Goog-FieldMask": "id,displayName,currentOpeningHours,businessStatus,userRatingCount,rating",
-    }
-    try:
-        response = requests.get(url, headers=headers, timeout=10)
-        if response.status_code == 200:
-            return response.json()
-        else:
-            print(f"Error fetching {place_id}: {response.status_code} - {response.text}")
-            return None
-    except Exception as e:
-        print(f"Exception fetching {place_id}: {e}")
-        return None
-
-
 def estimate_busyness(venue, hour, day_of_week):
     is_weekend = day_of_week in [5, 6]
     in_peak = venue["peak_start"] <= hour <= venue["peak_end"]
@@ -572,16 +552,8 @@ def main():
     results = []
 
     for venue in VENUES:
-        print(f"Fetching data for {venue['name']}...")
-        place_data = fetch_place_details(venue["place_id"])
-
-        # Use Google's openNow if available, otherwise fall back to known hours
-        if place_data and "currentOpeningHours" in place_data:
-            is_open = place_data.get("currentOpeningHours", {}).get("openNow", True)
-        else:
-            is_open = is_open_fallback(venue, hour, day_of_week)
-            if not is_open:
-                print(f"  → No Google hours for {venue['name']}, fallback says CLOSED")
+        # Open/closed comes from each venue's hard-coded hours (no Google API calls)
+        is_open = is_open_fallback(venue, hour, day_of_week)
 
         busyness = estimate_busyness(venue, hour, day_of_week)
 
@@ -597,12 +569,6 @@ def main():
             estimated_wait = 0
             min_wait = 0
             max_wait = 0
-
-        google_rating = None
-        google_rating_count = None
-        if place_data:
-            google_rating = place_data.get("rating")
-            google_rating_count = place_data.get("userRatingCount")
 
         venue_result = {
             "id": venue["id"],
@@ -627,12 +593,11 @@ def main():
             "max_wait": max_wait,
             "status": status,
             "status_color": status_color,
-            "google_rating": google_rating,
-            "google_rating_count": google_rating_count,
+            "google_rating": None,
+            "google_rating_count": None,
         }
 
         results.append(venue_result)
-        time.sleep(0.2)
 
     output = {
         "updated_at": now.isoformat(),
@@ -651,5 +616,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
